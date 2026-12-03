@@ -2,11 +2,11 @@
 
 ## 💡 Who are we?
 
-We are HMS Analytical Software GmbH, a seasoned provider of custom software solutions and data science services based in beautiful Heidelberg, Germany. With 30+ years of experience, our tech-savvy team delivers cutting-edge applications tailored to a wide range of industries.
+We are HMS Analytical Software GmbH, a seasoned provider of custom software/AI solutions and agentic transformation services based in beautiful Heidelberg, Germany. With 30+ years of experience, our tech-savvy team delivers cutting-edge applications tailored to a wide range of industries.
 
 ## 🔍 Why are we on GitHub?
 
-We're here to connect with the developer community, collaborate on exciting projects, and contribute to open-source initiatives. Together, we leverage collective expertise to drive innovation in software development and data science.
+We're here to connect with the developer community, collaborate on exciting projects, and contribute to open-source initiatives. Together, we leverage collective expertise to drive innovation in software and AI development.
 
 ## 🛠️ Our current projects
 
@@ -16,4 +16,4 @@ We're here to connect with the developer community, collaborate on exciting proj
 ## ⚡ Join the HMS team
 
 Passionate about software development and data science?
-Join our team at HMS Analytical Software! We offer exciting projects, open-source collaboration, and growth opportunities. Explore careers with us and shape the future of tech. [Check out our current job offers!](https://karriere.analytical-software.de/).
+Join our team at HMS Analytical Software! We offer exciting projects, open-source collaboration, and growth opportunities. Explore careers with us and shape the future of tech. [Check out our current job offers!](https://karriere.hms-data.de/)
